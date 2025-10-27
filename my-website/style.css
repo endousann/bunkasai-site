@@ -1,0 +1,69 @@
+/* === 全要素を DotGothic16 に統一 === */
+* {
+  font-family: "DotGothic16", sans-serif !important;
+}
+
+body {
+  background-color: #111;
+  color: #ddd;
+  font-family: "Courier New", monospace;
+  margin: 0;
+  padding: 0;
+  background-image: url("https://www.transparenttextures.com/patterns/dark-mosaic.png");
+}
+
+header {
+  background-color: #222;
+  border-bottom: 2px solid #555;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #0ff;
+  text-shadow: 0 0 8px #0ff;
+}
+
+nav a {
+  color: #0ff;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #fff;
+}
+
+main {
+  padding: 2rem;
+}
+
+section {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 1px solid #555;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 2px solid #555;
+  background-color: #222;
+  color: #777;
+}
+body {
+  font-family: "DotGothic16", sans-serif;
+  /* 他のスタイルもそのまま保持 */
+}
+
+h1, h2, nav a {
+  font-family: "DotGothic16", sans-serif;
+  /* 見出し・リンクにもこのフォントを使う */
+}
+
